@@ -1,6 +1,6 @@
 baseURL: https://harringa.com
 disablePathToLower: true
-languageCode: en-us
+locale: en-us
 ignoreFiles: [
     "build/*"
   ]
